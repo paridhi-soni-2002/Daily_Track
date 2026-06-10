@@ -1,0 +1,256 @@
+BASICS HTML AND CSS INTRODUCTION
+# Basics of HTML and CSS Introduction
+
+# Introduction to HTML
+
+HTML stands for **HyperText Markup Language**. It is the standard language used to create the structure of webpages.
+
+HTML defines different parts of a webpage such as:
+
+* Headings
+* Paragraphs
+* Images
+* Links
+* Forms
+* Tables
+
+HTML uses tags and elements to organize webpage content.
+
+---
+
+# Features of HTML
+
+* Easy to learn
+* Platform independent
+* Supported by all browsers
+* Used to structure webpages
+* Works with CSS and JavaScript
+
+---
+
+# Basic Structure of HTML
+
+```html id="m4x8k1"
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Webpage</title>
+</head>
+
+<body>
+
+    <h1>Welcome</h1>
+
+    <p>This is my first webpage.</p>
+
+</body>
+
+</html>
+```
+
+---
+
+# Common HTML Tags
+
+| Tag              | Purpose        |
+| ---------------- | -------------- |
+| `<h1>` to `<h6>` | Headings       |
+| `<p>`            | Paragraph      |
+| `<a>`            | Link           |
+| `<img>`          | Image          |
+| `<ul>`           | Unordered List |
+| `<ol>`           | Ordered List   |
+| `<li>`           | List Item      |
+| `<form>`         | Form           |
+
+---
+
+# Example of HTML Elements
+
+## Heading
+
+```html id="q7n2v5"
+<h1>Frontend Development</h1>
+```
+
+## Paragraph
+
+```html id="d9v3m6"
+<p>HTML is used to create webpage structure.</p>
+```
+
+## Link
+
+```html id="t5m1x8"
+<a href="https://google.com">Google</a>
+```
+
+---
+
+# Introduction to CSS
+
+CSS stands for **Cascading Style Sheets**. It is used to style and design webpages.
+
+CSS controls:
+
+* Colors
+* Fonts
+* Layouts
+* Spacing
+* Responsive design
+* Animations
+
+HTML creates structure, while CSS adds styling.
+
+---
+
+# Features of CSS
+
+* Makes webpages attractive
+* Reduces repetitive code
+* Supports responsive design
+* Easy customization
+* Improves user interface
+
+---
+
+# CSS Syntax
+
+```css id="q2n7v4"
+selector {
+   property: value;
+}
+```
+
+Example:
+
+```css id="u8k3m1"
+h1 {
+   color: blue;
+}
+```
+
+---
+
+# Types of CSS
+
+## 1. Inline CSS
+
+```html id="r4v9n2"
+<h1 style="color:red;">Hello</h1>
+```
+
+---
+
+## 2. Internal CSS
+
+```html id="x1m6k7"
+<style>
+
+h1{
+   color: blue;
+}
+
+</style>
+```
+
+---
+
+## 3. External CSS
+
+HTML:
+
+```html id="w7k2n5"
+<link rel="stylesheet" href="style.css">
+```
+
+CSS:
+
+```css id="f9m3v1"
+h1{
+   color: green;
+}
+```
+
+---
+
+# Common CSS Properties
+
+| Property           | Purpose          |
+| ------------------ | ---------------- |
+| `color`            | Text color       |
+| `background-color` | Background color |
+| `font-size`        | Text size        |
+| `margin`           | Outside spacing  |
+| `padding`          | Inside spacing   |
+| `border`           | Element border   |
+
+---
+
+# Example of HTML and CSS Together
+
+## HTML File
+
+```html id="b4x8m2"
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>My Website</h1>
+
+    <p>Learning HTML and CSS.</p>
+
+</body>
+
+</html>
+```
+
+---
+
+## CSS File
+
+```css id="n6v1k7"
+body{
+   background-color: lightblue;
+}
+
+h1{
+   color: darkblue;
+}
+
+p{
+   font-size: 20px;
+}
+```
+
+---
+
+# Advantages of HTML and CSS
+
+## HTML
+
+* Creates webpage structure
+* Easy to use
+* Beginner-friendly
+
+## CSS
+
+* Improves webpage appearance
+* Creates responsive layouts
+* Makes websites attractive
+
+---
+
+# Conclusion
+
+HTML and CSS are the foundation of frontend web development. HTML is used for structuring webpages, while CSS is used for styling and designing them. Together they help create modern, responsive, and attractive websites.
+
+

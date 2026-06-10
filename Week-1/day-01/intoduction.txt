@@ -1,0 +1,170 @@
+HTML INTRODUCTION
+# HTML Introduction
+
+## What is HTML?
+
+HTML stands for **HyperText Markup Language**. It is the standard language used to create webpages and web applications.
+
+HTML provides the basic structure of a webpage by using different tags and elements.
+
+---
+
+# Features of HTML
+
+* Easy to learn and use
+* Platform independent
+* Used to create webpage structure
+* Supports images, videos, links, and forms
+* Works with CSS and JavaScript
+
+---
+
+# Basic Structure of HTML
+
+```html id="m4x8k1"
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Webpage</title>
+</head>
+
+<body>
+
+    <h1>Hello World</h1>
+    <p>This is my first HTML page.</p>
+
+</body>
+
+</html>
+```
+
+---
+
+# Explanation of HTML Tags
+
+| Tag               | Purpose                          |
+| ----------------- | -------------------------------- |
+| `<!DOCTYPE html>` | Defines HTML5 document           |
+| `<html>`          | Root element of webpage          |
+| `<head>`          | Contains metadata and title      |
+| `<title>`         | Title shown in browser tab       |
+| `<body>`          | Contains visible webpage content |
+| `<h1>`            | Main heading                     |
+| `<p>`             | Paragraph                        |
+
+---
+
+# HTML Elements
+
+HTML elements are the building blocks of webpages.
+
+Example:
+
+```html id="q7n2v5"
+<h1>Welcome</h1>
+```
+
+Here:
+
+* `<h1>` → Opening tag
+* `Welcome` → Content
+* `</h1>` → Closing tag
+
+---
+
+# Common HTML Tags
+
+## Heading Tags
+
+```html id="d9v3m6"
+<h1>Main Heading</h1>
+<h2>Sub Heading</h2>
+```
+
+Used for titles and headings.
+
+---
+
+## Paragraph Tag
+
+```html id="t5m1x8"
+<p>This is a paragraph.</p>
+```
+
+Used for writing text.
+
+---
+
+## Anchor Tag
+
+```html id="q2n7v4"
+<a href="https://google.com">Visit Google</a>
+```
+
+Used to create links.
+
+---
+
+## Image Tag
+
+```html id="u8k3m1"
+<img src="image.jpg" alt="Image">
+```
+
+Used to display images.
+
+---
+
+## List Tags
+
+### Unordered List
+
+```html id="r4v9n2"
+<ul>
+   <li>HTML</li>
+   <li>CSS</li>
+</ul>
+```
+
+### Ordered List
+
+```html id="x1m6k7"
+<ol>
+   <li>Step 1</li>
+   <li>Step 2</li>
+</ol>
+```
+
+---
+
+# Applications of HTML
+
+* Portfolio websites
+* Blogs
+* E-commerce websites
+* Educational websites
+* Forms and surveys
+
+---
+
+# Advantages of HTML
+
+* Beginner-friendly
+* Free to use
+* Supported by all browsers
+* Easy webpage creation
+
+---
+
+# Limitations of HTML
+
+* Cannot create dynamic functionality alone
+* Needs CSS for styling
+* Needs JavaScript for interactivity
+
+---
+
+# Conclusion
+
+HTML is the foundation of web development. It is used to structure webpages and works together with CSS and JavaScript to create modern and responsive websites.
